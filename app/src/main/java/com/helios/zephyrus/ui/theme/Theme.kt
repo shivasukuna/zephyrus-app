@@ -38,7 +38,7 @@ private val DarkColorScheme = darkColorScheme(
     // Borders / outlines
     outline = Outline,
 
-    // 🔥 CRITICAL (removes purple tint)
+    // Removes purple tint
     surfaceTint = Color.Unspecified
 )
 
